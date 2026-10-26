@@ -1,0 +1,6 @@
+{
+  "name": "Project Architecture Builder",
+  "description": "Upload or send project architecture diagrams, screenshots, or text specifications to automatically generate, scaffold, and build the exact project architecture directly onto your laptop or as an instant download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
